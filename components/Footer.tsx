@@ -30,7 +30,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} {site.name}</span>
-          <span>Draft v0.3</span>
+          <span>Draft v0.4</span>
         </div>
       </div>
     </footer>

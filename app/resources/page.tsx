@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BookStack, Star } from "@/components/Doodles";
 import { resources } from "@/content/resources";
 import { ExtLink, PageHeader, valueColor } from "@/components/ui";
 
@@ -7,7 +8,7 @@ export const metadata: Metadata = { title: "Resources" };
 export default function Resources() {
   return (
     <>
-      <PageHeader label="Self-Learning Resources" title={<>Four stories, <em>four values</em></>} />
+      <PageHeader doodle={<><BookStack style={{ width: 170 }} /><Star style={{ width: 30 }} color="var(--love)" /></>} label="Self-Learning Resources" title={<>Four stories, <em>four values</em></>} />
       <section className="section" style={{ paddingTop: 16 }}>
         <div className="container" style={{ display: "grid", gap: 28 }}>
           {resources.map((r) => {
@@ -15,9 +16,9 @@ export default function Resources() {
             return (
               <article key={r.title} className="card" style={c}>
                 <div className="story">
-                  <ExtLink href={r.url} className="book" style={c}>
+                  <ExtLink href={r.url} className={r.image ? "cover-book" : "book"} style={c}>
                     {r.image ? (
-                      <img src={r.image} alt={r.title} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+                      <img src={r.image} alt={`${r.title} book cover`} />
                     ) : (
                       <>
                         <span className="value">{r.value}</span>

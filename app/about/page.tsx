@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SpeechBubble, Star } from "@/components/Doodles";
 import { director, members } from "@/content/team";
 import { research, outputs, teaching, knowledgeTransfer } from "@/content/about";
 import { projects } from "@/content/projects";
@@ -30,7 +31,7 @@ export default function About() {
 
   return (
     <>
-      <PageHeader label="About us" title={<>The people and research behind <em>the stories</em></>} />
+      <PageHeader doodle={<><SpeechBubble style={{ width: 130 }} /><Star style={{ width: 34, marginLeft: -8 }} /></>} label="About us" title={<>The people and research behind <em>the stories</em></>} />
       <nav className="subnav" aria-label="About us sections">
         <div className="container">
           {sections.map((s) => <a key={s.id} href={`#${s.id}`}>{s.label}</a>)}

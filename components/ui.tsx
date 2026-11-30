@@ -47,10 +47,21 @@ export function Chapter({ n, title, intro, aside }: { n?: string; title: ReactNo
   );
 }
 
-export function PageHeader({ label, title, intro }: { label?: string; title: ReactNode; intro?: string }) {
+export function PageHeader({
+  label,
+  title,
+  intro,
+  doodle,
+}: {
+  label?: string;
+  title: ReactNode;
+  intro?: string;
+  doodle?: ReactNode;
+}) {
   return (
     <section className="page-header">
-      <div className="container">
+      <div className="container" style={{ position: "relative" }}>
+        {doodle && <div className="page-doodle">{doodle}</div>}
         {label && <span className="chapter-label">{label}</span>}
         <h1>{title}</h1>
         {intro && <p>{intro}</p>}

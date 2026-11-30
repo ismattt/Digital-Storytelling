@@ -5,6 +5,7 @@ import { resources } from "@/content/resources";
 import { outputs } from "@/content/about";
 import { Chapter, ExtLink, PagePattern, Scribble, StatusBadge, valueColor } from "@/components/ui";
 import YouTube from "@/components/YouTube";
+import { BookStack, PaperPlane, SpeechBubble, Star } from "@/components/Doodles";
 
 export default function Home() {
   return (
@@ -24,6 +25,10 @@ export default function Home() {
             </div>
           </div>
           <div className="collage">
+            <PaperPlane className="d-plane" />
+            <Star className="d-star-1" />
+            <Star className="d-star-2" color="var(--empathy)" />
+            <BookStack className="d-books" />
             <figure className="snap snap-1">
               <img src="/images/project-crac.jpg" alt="Primary school students taking part in a digital storytelling session" />
               <figcaption>Positive and Life Education</figcaption>
@@ -47,6 +52,7 @@ export default function Home() {
           <div className="shelf">
             {resources.map((r) => (
               <ExtLink key={r.title} href={r.url} className="book" style={{ "--c": valueColor[r.value] } as React.CSSProperties}>
+                {r.image && <img src={r.image} alt="" className="book-cover" />}
                 <span className="value">{r.value}</span>
                 <h3>{r.title}</h3>
                 <p>{r.lesson}</p>
@@ -92,7 +98,10 @@ export default function Home() {
       {/* Video */}
       <section className="section band">
         <div className="container video-wrap">
-          <Chapter n="Chapter 3" title={<>See digital storytelling <em>in action</em></>} />
+          <div style={{ position: "relative" }}>
+            <Chapter n="Chapter 3" title={<>See digital storytelling <em>in action</em></>} />
+            <SpeechBubble className="d-bubble" />
+          </div>
           <YouTube id={site.homeVideo} title={site.heading} />
         </div>
       </section>
@@ -129,6 +138,7 @@ export default function Home() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="endpage">
+            <PaperPlane className="d-end-plane" />
             <div className="dots" aria-hidden="true">
               {Object.values(valueColor).map((c) => <span key={c} style={{ background: c }} />)}
             </div>

@@ -12,6 +12,7 @@ export type Resource = {
 export const resources: Resource[] = [
   {
     title: "Bloom",
+    image: "/images/cover-bloom.jpg",
     value: "Empathy",
     summary:
       "An old man’s flower stops blooming after he sends away a little girl who visited it daily with kindness. Watering it and talking about himself does not help. When the girl encourages him to praise the flower and express his care, he begins focusing on its needs. The flower blooms again, bringing him joy and love.",
@@ -20,6 +21,7 @@ export const resources: Resource[] = [
   },
   {
     title: "The Fix-It Man",
+    image: "/images/cover-fix-it-man.jpg",
     value: "Resilience",
     summary:
       "After her mother’s death, a young girl and her father struggle to adjust to life as a family of two. Believing her father can fix anything, she finds comfort in his strength and love. Together, they support one another and slowly rebuild their lives. When they repair her broken teddy bear, they also begin to heal their broken hearts.",
@@ -28,6 +30,7 @@ export const resources: Resource[] = [
   },
   {
     title: "Ella & Mrs Gooseberry",
+    image: "/images/cover-ella.jpg",
     value: "Love",
     summary:
       "Ella discovers that Mrs. Gooseberry feels lonely after losing her love. Wanting to help, Ella learns what love means and gives Mrs. Gooseberry a kitten. The thoughtful gift brings her happiness and companionship, showing Ella that kindness and love can brighten someone’s life.",
@@ -36,6 +39,7 @@ export const resources: Resource[] = [
   },
   {
     title: "SKY Private EYE",
+    image: "/images/cover-sky-private-eye.jpg",
     value: "Teamwork",
     summary:
       "At the Prince’s fancy-dress ball, the winner of the best costume competition mysteriously disappears, leaving only a sparkly slipper behind. Sky Private Eye and her dog, Snuffle, investigate the clues, using detective gadgets and clever ideas to discover the mystery winner, Cinderella.",

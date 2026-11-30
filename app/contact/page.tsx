@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PaperPlane } from "@/components/Doodles";
 import { site } from "@/content/site";
 import { PageHeader } from "@/components/ui";
 
@@ -7,7 +8,7 @@ export const metadata: Metadata = { title: "Contact" };
 export default function Contact() {
   return (
     <>
-      <PageHeader label="Contact us" title={<>Let&apos;s write the next story <em>together</em></>} intro={site.contactIntro} />
+      <PageHeader doodle={<PaperPlane style={{ width: 220 }} />} label="Contact us" title={<>Let&apos;s write the next story <em>together</em></>} intro={site.contactIntro} />
       <section className="section" style={{ paddingTop: 16 }}>
         <div className="container grid grid-2">
           <div className="card contact-card fold" style={{ borderTop: "6px solid var(--resilience)" }}>

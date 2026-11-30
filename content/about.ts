@@ -89,7 +89,7 @@ export const knowledgeTransfer: { title: string; links: LinkItem[] }[] = [
     links: [{ label: "The Standard", url: "https://www.thestandard.com.hk/news/article/58845/Digital-English-stories-can-be-telling-in-schools" }],
   },
   {
-    title: "Lingnan University study finds digital storytelling enhances positive attitudes and values of primary students",
+    title: "Hong Kong Lingnan University study finds digital storytelling enhances positive attitudes and values of primary students",
     links: [
       { label: "Dot Dot News English", url: "https://english.dotdotnews.com/a/202312/17/AP657e7538e4b07371379b28d1.html" },
       { label: "Asia Research News", url: "https://www.asiaresearchnews.com/content/hong-kong-lingnan-university-study-finds-digital-storytelling-enhances-positive-attitudes" },
@@ -97,13 +97,24 @@ export const knowledgeTransfer: { title: string; links: LinkItem[] }[] = [
     ],
   },
   {
-    title: "中文媒體報道 Chinese-language coverage",
+    title: "港嶺大研究發現課程中引數位說故事助提升學生正面態度",
     links: [
-      { label: "Hong Kong China News Agency", url: "https://www.ln.edu.hk/cht/news/press-releases/20231217/lingnan-university-study-finds-digital-storytelling-enhances-positive-attitudes-and-values-of-primary-students" }, // CHECK: same as Lingnan link
-      { label: "大公文匯", url: "https://www.tkww.hk/a/202312/17/AP657e91c1e4b05c88581327e4.html" },
-      { label: "點新聞", url: "https://www.tkww.hk/a/202312/17/AP657e91c1e4b05c88581327e4.html" }, // CHECK: same as 大公文匯
-      { label: "Line Today", url: "https://today.line.me/hk_sunset.html" }, // CHECK: general page, not an article
-      { label: "Wen Wei Po Facebook", url: "https://today.line.me/hk_sunset.html" }, // CHECK: same as Line Today
+      { label: "Hong Kong China News Agency", url: "https://www.ln.edu.hk/cht/news/press-releases/20231217/lingnan-university-study-finds-digital-storytelling-enhances-positive-attitudes-and-values-of-primary-students" },
     ],
+  },
+  {
+    title: "嶺大研究：課程引入數位說故事有助培養學生正向價值觀",
+    links: [
+      { label: "大公文匯", url: "https://www.tkww.hk/a/202312/17/AP657e91c1e4b05c88581327e4.html" },
+      { label: "點新聞", url: "https://www.tkww.hk/a/202312/17/AP657e91c1e4b05c88581327e4.html" },
+    ],
+  },
+  {
+    title: "嶺大揭數位說故事 提升學生英語水平",
+    links: [{ label: "Line Today", url: "https://today.line.me/hk_sunset.html" }], // CHECK: general Line page, not the article
+  },
+  {
+    title: "嶺大創數位故事法 助學童樹立正面價值觀",
+    links: [{ label: "Wen Wei Po Facebook", url: "https://today.line.me/hk_sunset.html" }], // CHECK: same as Line Today
   },
 ];

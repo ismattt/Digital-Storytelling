@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Pencil, Star } from "@/components/Doodles";
 import { projects } from "@/content/projects";
 import { ExtLink, PagePattern, PageHeader, StatusBadge } from "@/components/ui";
 
@@ -7,7 +8,7 @@ export const metadata: Metadata = { title: "Projects" };
 export default function Projects() {
   return (
     <>
-      <PageHeader label="Projects" title={<>Research that brings stories <em>into classrooms</em></>} />
+      <PageHeader doodle={<><Pencil style={{ width: 150 }} /><Star style={{ width: 30 }} color="var(--resilience)" /></>} label="Projects" title={<>Research that brings stories <em>into classrooms</em></>} />
       <section className="section" style={{ paddingTop: 16 }}>
         <div className="container grid grid-2">
           {projects.map((p, i) => (
