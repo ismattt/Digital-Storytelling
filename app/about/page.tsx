@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { director, members } from "@/content/team";
 import { research, outputs, teaching, knowledgeTransfer } from "@/content/about";
+import { projects } from "@/content/projects";
+import { site } from "@/content/site";
 import { Avatar, ExtLink, PageHeader } from "@/components/ui";
 
 export const metadata: Metadata = { title: "About us" };
@@ -26,6 +28,19 @@ export default function About() {
 
       <section className="section" id="director">
         <div className="container">
+          <div className="mission" style={{ marginBottom: 56 }}>
+            <div>
+              <span className="eyebrow">Our mission</span>
+              <h2>{site.heading}</h2>
+              <p>{site.mission}</p>
+            </div>
+            <div className="stats">
+              <div className="stat"><strong>{projects.length}</strong><span>funded projects</span></div>
+              <div className="stat"><strong>{projects.filter((p) => p.status === "Active").length}</strong><span>active projects</span></div>
+              <div className="stat"><strong>{outputs.length}</strong><span>recent publications</span></div>
+              <div className="stat"><strong>4</strong><span>self-learning story resources</span></div>
+            </div>
+          </div>
           <span className="eyebrow">Lab Director</span>
           <div className="card" style={{ marginTop: 12 }}>
             <div className="director">

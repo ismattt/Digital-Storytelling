@@ -9,7 +9,7 @@ export const director = {
     "She is the leader of this digital storytelling (DST) lab and is responsible for several projects presented in this website.",
   ],
   profileUrl: "https://scholars.cityu.edu.hk/en/persons/baohuayu/",
-  photo: "", // TODO: add Prof. Yu's photo
+  photo: "/team/yu-baohua.jpg",
 };
 
 export const members = [

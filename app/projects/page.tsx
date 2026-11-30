@@ -12,7 +12,7 @@ export default function Projects() {
         <div className="container grid grid-2">
           {projects.map((p) => (
             <article key={p.title} className="card">
-              {p.image ? <img src={p.image} alt="" className="card-img" /> : <div className="card-img-empty">DST</div>}
+              {p.image ? <img src={p.image} alt="" className="card-img" /> : <div className="card-img-empty">Work in progress</div>}
               <div className="card-body">
                 <div className="meta-row">
                   <StatusBadge status={p.status} />

@@ -13,6 +13,9 @@ export const site = {
   ],
   contactIntro:
     "We welcome collaboration with schools interested in implementing our DST projects, and we also invite prospective students who would like to join our team to get in touch.",
+  // DRAFT mission statement written for this site. Please confirm the wording with Prof. Yu.
+  mission:
+    "Led by Prof. YU Baohua in the Department of English at City University of Hong Kong, our lab studies how digital storytelling can support English language learning and value education. Through funded research projects with schools, student teachers and researchers, we design, trial and share story-based resources that help learners grow in language, digital skills and core values such as empathy, resilience, love and teamwork.",
   // YouTube video shown on the home page
   homeVideo: "W4dtFJeemGg",
 };

@@ -13,6 +13,7 @@ export default function Home() {
           <div>
             <span className="eyebrow">{site.department}</span>
             <h1>{site.heading}</h1>
+            <p className="hero-lead">{site.mission}</p>
             <div className="hero-actions">
               <Link href="/projects" className="btn btn-primary">Projects</Link>
               <Link href="/about" className="btn btn-outline">About us</Link>
