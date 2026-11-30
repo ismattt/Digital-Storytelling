@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/sunshine/Documents/GitHub/Digital-Storytelling/app/not-found.tsx"],"sourcesContent":["import Link from \"next/link\";\n\nexport default function NotFound() {\n  return (\n    <section className=\"section\">\n      <div className=\"container\">\n        <h1>Page not found</h1>\n        <p className=\"lead\">This page may have moved when we updated the website.</p>\n        <Link href=\"/\" className=\"btn btn-primary\">Back to home</Link>\n      </div>\n    </section>\n  );\n}\n"],"names":["NotFound","className","href"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBACE,8OAAC;QAAQC,WAAU;kBACjB,cAAA,8OAAC;YAAIA,WAAU;;8BACb,8OAAC;8BAAG;;;;;;8BACJ,8OAAC;oBAAEA,WAAU;8BAAO;;;;;;8BACpB,8OAAC,0LAAI;oBAACC,MAAK;oBAAID,WAAU;8BAAkB;;;;;;;;;;;;;;;;;AAInD"}}]
-}
