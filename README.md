@@ -1,4 +1,4 @@
-# DST in Language and Value Education: website (draft v0.1)
+# DST in Language and Value Education: website (draft v0.2)
 
 New website for the Digital Storytelling Lab, Department of English, CityU. It replaces the Wix site at digitalstorytellin4.wixsite.com/my-site-2.
 
@@ -27,49 +27,47 @@ Then open http://localhost:3000.
    git remote add origin https://github.com/<your-username>/cityu-dst-website.git
    git push -u origin main
    ```
-3. Go to vercel.com, sign in with GitHub, click **Add New → Project**, pick the repo and click **Deploy**. No settings need changing.
+3. Go to vercel.com, sign in with GitHub, click **Add New → Project** and pick the repo. Set **Root Directory** to `dst-website`, then click **Deploy**.
 4. You get a link like `cityu-dst-website.vercel.app`. Every later push to `main` updates the site automatically.
 
 **Handing over later:** transfer the GitHub repo (Settings → Transfer ownership) and the Vercel project (Project Settings → Transfer) to the team's account.
 
 ## How to edit content
 
-All text lives in the `content/` folder, so most updates never touch page code.
+All text lives in the `content/` folder, so most updates never touch page code. Everything there is taken from the lab's current website.
 
 | What to change | File |
 | --- | --- |
-| Site name, mission, email, address, the four values | `content/site.ts` |
-| Team members and the milestones timeline | `content/team.ts` |
-| Research projects (each gets its own page) | `content/projects.ts` |
-| Story resources | `content/resources.ts` |
-| Publications, recognition, media coverage | `content/publications.ts` |
-| News and events | `content/news.ts` |
+| Site name, heading, email, address, contact text, home video | `content/site.ts` |
+| Lab Director and Lab Members | `content/team.ts` |
+| Research, Lab-related Outputs, Teaching, Knowledge Transfer | `content/about.ts` |
+| Projects and their "Explore more" links | `content/projects.ts` |
+| Self-Learning Resources | `content/resources.ts` |
 
-**Photos:** put an image in `public/team/` (e.g. `public/team/yu-baohua.jpg`) and set `photo: "/team/yu-baohua.jpg"` for that person in `content/team.ts`. Without a photo, initials are shown.
+**Images:** put files in `public/images/` (or `public/team/` for headshots) and reference them as `/images/name.jpg`.
 
-**Videos:** upload to YouTube and add the video ID to the project's `videos` list. Videos are never stored on the site, so it stays fast and uses almost no bandwidth.
+**Videos:** link to YouTube. Videos are never stored on the site, so it stays fast and uses almost no bandwidth.
 
 ## Pages
 
 - `/` Home
-- `/about` About: mission banner, team grid, milestones timeline
-- `/projects` and `/projects/grf`, `/projects/tdg`, `/projects/crac`, `/projects/qef`
-- `/resources` Story resources
-- `/publications` Publications and media coverage
-- `/news` News and events
+- `/about` About us: Lab Director, Lab Members, Research, Lab-related Outputs, Teaching, Knowledge Transfer
+- `/projects` Projects (Explore more links to the existing project pages for now)
+- `/resources` Self-Learning Resources
 - `/contact` Contact
 
 ## Still needed from the team
 
-- Headshots and 2 to 3 sentence bios (especially Dr. Wang and Anna, plus titles)
-- CityU Scholars profile links
-- Details for the TDG and CRAC projects (aims, team, dates, outcomes)
-- Story cover images for the resources
-- DOI or links for each publication, and links for the media coverage
-- Confirm milestone dates
-- Confirm spelling of "Prof. Teresa KWONG" (the old site says "KOWNG", likely a typo)
+- Prof. Yu's photo, and photos of Dr. Wang and Ms. Xia if wanted
+- Correct links for the Teaching buttons (they currently all point to CGHE Seminar 1)
+- Correct links for Hong Kong China News Agency, 點新聞, Line Today and Wen Wei Po Facebook (some repeat other links)
+- The correct page for the TDG project (the old site links it to a GRF page) and a page for the CRAC project
+- An image for the GRF and TDG project cards
+- Cover images for the four resources
+- Optional for the redesigned About page: a short mission statement and key milestone dates
 
 ## Planned next phases
 
-1. "Ask AI" research assistant (Gemini API through a Vercel serverless function)
-2. Publications and news fed from a shared Google Sheet so the team can update without code
+1. Move the GRF and QEF project pages (People, Events, News, project resources) from Wix into this site
+2. "Ask AI" research assistant (Gemini API through a Vercel serverless function)
+3. Publications and news fed from a shared Google Sheet so the team can update without code

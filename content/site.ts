@@ -1,9 +1,8 @@
-// General site details. Edit these to change text that appears across the site.
+// General site details. All text here is taken from the lab's current website.
 
 export const site = {
   name: "DST in Language and Value Education",
-  shortName: "DST Lab",
-  tagline: "Digital Storytelling in Culture, Value & Language Education",
+  heading: "Digital Storytelling in Culture, Value & Language Education",
   department: "Department of English, City University of Hong Kong",
   email: "digitalstorytellingteam@gmail.com",
   address: [
@@ -12,23 +11,16 @@ export const site = {
     "83 Tat Chee Avenue, Kowloon Tong",
     "Hong Kong",
   ],
-  mission:
-    "We research how digital storytelling can help students grow, both as English language learners and as people. Our projects bring stories, technology and value education into real classrooms across Hong Kong, working with schools, student teachers and researchers.",
-  // The four core values used across the GRF project and the teaching resources.
-  values: [
-    { name: "Empathy", text: "Kind words and thoughtful actions help others feel valued and supported." },
-    { name: "Resilience", text: "Difficult times can be overcome through hope, love and mutual support." },
-    { name: "Love", text: "Love, kindness and companionship can heal loneliness." },
-    { name: "Teamwork", text: "Cooperation and sharing ideas help us solve problems together." },
-  ],
+  contactIntro:
+    "We welcome collaboration with schools interested in implementing our DST projects, and we also invite prospective students who would like to join our team to get in touch.",
+  // YouTube video shown on the home page
+  homeVideo: "W4dtFJeemGg",
 };
 
 export const nav = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
+  { href: "/about", label: "About us" },
   { href: "/projects", label: "Projects" },
   { href: "/resources", label: "Resources" },
-  { href: "/publications", label: "Publications" },
-  { href: "/news", label: "News & Events" },
   { href: "/contact", label: "Contact" },
 ];

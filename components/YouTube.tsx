@@ -16,7 +16,7 @@ export default function YouTube({ id, title }: { id: string; title: string }) {
         />
       ) : (
         <button onClick={() => setPlay(true)} aria-label={`Play video: ${title}`}>
-          <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" />
+          <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" />
           <span className="play" />
         </button>
       )}

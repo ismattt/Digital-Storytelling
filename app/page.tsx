@@ -1,10 +1,9 @@
 import Link from "next/link";
 import { site } from "@/content/site";
 import { projects } from "@/content/projects";
-import { publications } from "@/content/publications";
-import { events, news } from "@/content/news";
-import { StatusBadge, valueColor } from "@/components/ui";
-import StoryArt from "@/components/StoryArt";
+import { resources } from "@/content/resources";
+import { StatusBadge } from "@/components/ui";
+import YouTube from "@/components/YouTube";
 
 export default function Home() {
   return (
@@ -13,98 +12,55 @@ export default function Home() {
         <div className="container hero-grid">
           <div>
             <span className="eyebrow">{site.department}</span>
-            <h1>
-              Digital storytelling in <em>culture, value</em> and language education
-            </h1>
-            <p className="lead">{site.mission}</p>
+            <h1>{site.heading}</h1>
             <div className="hero-actions">
-              <Link href="/projects" className="btn btn-primary">Explore our projects</Link>
-              <Link href="/resources" className="btn btn-ghost">Free story resources</Link>
+              <Link href="/projects" className="btn btn-primary">Projects</Link>
+              <Link href="/about" className="btn btn-outline">About us</Link>
             </div>
           </div>
-          <StoryArt />
-        </div>
-      </section>
-
-      <section className="section section-alt">
-        <div className="container">
-          <div className="section-head">
-            <div>
-              <span className="eyebrow">What we teach through stories</span>
-              <h2>Four core values</h2>
-            </div>
-            <Link href="/resources" className="link-arrow">See the story resources →</Link>
-          </div>
-          <div className="grid grid-4">
-            {site.values.map((v) => (
-              <div key={v.name} className="card value-card" style={{ ["--c" as string]: valueColor[v.name] }}>
-                <h3>{v.name}</h3>
-                <p style={{ margin: 0 }}>{v.text}</p>
-              </div>
-            ))}
-          </div>
+          <YouTube id={site.homeVideo} title={site.heading} />
         </div>
       </section>
 
       <section className="section">
         <div className="container">
           <div className="section-head">
-            <div>
-              <span className="eyebrow">Research</span>
-              <h2>Our projects</h2>
-            </div>
+            <h2>Projects</h2>
             <Link href="/projects" className="link-arrow">All projects →</Link>
           </div>
           <div className="grid grid-2">
             {projects.map((p) => (
-              <Link key={p.slug} href={`/projects/${p.slug}`} className="card card-link">
-                <div className="meta-row">
-                  <StatusBadge status={p.status} />
-                  <span className="grant">{p.grant}</span>
+              <div key={p.title} className="card">
+                <div className="card-body">
+                  <div className="meta-row">
+                    <StatusBadge status={p.status} />
+                    <span className="grant">{p.grant}</span>
+                  </div>
+                  <h3>{p.title}</h3>
                 </div>
-                <h3>{p.shortTitle}</h3>
-                <p>{p.summary}</p>
-                <span className="spacer" />
-                <span className="link-arrow">Read more →</span>
-              </Link>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       <section className="section section-alt">
-        <div className="container grid grid-2" style={{ gap: 56 }}>
-          <div>
-            <span className="eyebrow">Latest</span>
-            <h2>News & events</h2>
-            <ul className="list">
-              {events.slice(0, 2).map((e) => (
-                <li key={e.title}>
-                  <span className="pub-title">{e.title}</span>
-                  <span className="pub-meta">{e.date}{e.time ? ` · ${e.time}` : ""}</span>
-                </li>
-              ))}
-              {news.slice(0, 1).map((n) => (
-                <li key={n.url}>
-                  <a href={n.url} target="_blank" rel="noreferrer" className="pub-title">{n.title}</a>
-                  <span className="pub-meta">{n.source}</span>
-                </li>
-              ))}
-            </ul>
-            <p style={{ marginTop: 20 }}><Link href="/news" className="link-arrow">All news & events →</Link></p>
+        <div className="container">
+          <div className="section-head">
+            <h2>Self-Learning Resources</h2>
+            <Link href="/resources" className="link-arrow">All resources →</Link>
           </div>
-          <div>
-            <span className="eyebrow">Recent publications</span>
-            <h2>From the lab</h2>
-            <ul className="list">
-              {publications.slice(0, 3).map((p) => (
-                <li key={p.title}>
-                  <span className="pub-title">{p.title}</span>
-                  <span className="pub-meta">{p.authors} ({p.year}). <em>{p.venue}</em></span>
-                </li>
-              ))}
-            </ul>
-            <p style={{ marginTop: 20 }}><Link href="/publications" className="link-arrow">All publications →</Link></p>
+          <div className="grid grid-4">
+            {resources.map((r) => (
+              <a key={r.title} href={r.url} target="_blank" rel="noreferrer" className="card" style={{ textDecoration: "none" }}>
+                <div className="card-body">
+                  <span className="value-label">{r.value}</span>
+                  <h3 style={{ marginTop: 8 }}>{r.title}</h3>
+                  <span className="spacer" />
+                  <span className="link-arrow">Start Learning ↗</span>
+                </div>
+              </a>
+            ))}
           </div>
         </div>
       </section>
@@ -113,10 +69,10 @@ export default function Home() {
         <div className="container">
           <div className="cta">
             <div>
-              <h2>Work with us</h2>
-              <p>We welcome schools that want to bring our projects into their classrooms, and students who want to join the team.</p>
+              <h2>Contact us</h2>
+              <p>{site.contactIntro}</p>
             </div>
-            <Link href="/contact" className="btn">Get in touch</Link>
+            <a href={`mailto:${site.email}`} className="btn">Email us</a>
           </div>
         </div>
       </section>
