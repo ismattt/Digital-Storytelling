@@ -1,9 +1,6 @@
 {
-  "app": {
-    "[project]/app/about/page": [],
-    "[project]/app/page": []
-  },
-  "appUsingSizeAdjust": true,
+  "app": {},
+  "appUsingSizeAdjust": false,
   "pages": {},
   "pagesUsingSizeAdjust": false
 }

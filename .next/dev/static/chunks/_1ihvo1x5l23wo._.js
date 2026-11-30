@@ -1,5 +1,5 @@
 (globalThis["TURBOPACK_CHUNK_LISTS"] || (globalThis["TURBOPACK_CHUNK_LISTS"] = [])).push({
     script: typeof document === "object" ? document.currentScript : undefined,
-    chunks: ["static/chunks/_0ksj6oq8mki-f._.css","static/chunks/_1uda048p3vdka._.js"],
+    chunks: ["static/chunks/_0qoxe-7b3o0zk._.css","static/chunks/_1tl4m-b7ayawa._.js"],
     source: "entry"
 });
