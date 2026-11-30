@@ -2,8 +2,7 @@ import Link from "next/link";
 import { site } from "@/content/site";
 import { projects } from "@/content/projects";
 import { resources } from "@/content/resources";
-import { outputs } from "@/content/about";
-import { Chapter, ExtLink, PagePattern, Scribble, StatusBadge, valueColor } from "@/components/ui";
+import { Chapter, ExtLink, Scribble, StatusBadge, valueColor } from "@/components/ui";
 import YouTube from "@/components/YouTube";
 import { BookStack, PaperPlane, SpeechBubble, Star } from "@/components/Doodles";
 
@@ -41,11 +40,22 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Values: the four stories */}
+      {/* Video */}
       <section className="section band">
+        <div className="container video-wrap">
+          <div style={{ position: "relative" }}>
+            <Chapter n="Chapter 1" title={<>See digital storytelling <em>in action</em></>} />
+            <SpeechBubble className="d-bubble" />
+          </div>
+          <YouTube id={site.homeVideo} title={site.heading} />
+        </div>
+      </section>
+
+      {/* Values: the four stories */}
+      <section className="section">
         <div className="container">
           <Chapter
-            n="Chapter 1"
+            n="Chapter 2"
             title={<>Four values, <em>four stories</em></>}
             aside={<Link href="/resources" className="link-arrow">All resources →</Link>}
           />
@@ -63,73 +73,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Projects */}
-      <section className="section">
-        <div className="container">
-          <Chapter
-            n="Chapter 2"
-            title={<>Our <em>projects</em></>}
-            aside={<Link href="/projects" className="link-arrow">All projects →</Link>}
-          />
-          <div className="grid grid-2">
-            {projects.map((p, i) => (
-              <article key={p.title} className="card">
-                {p.image ? (
-                  <img src={p.image} alt="" className="project-img" />
-                ) : (
-                  <div className="project-wip"><PagePattern /><span>Work in progress</span></div>
-                )}
-                <div className="card-body">
-                  <div className="meta-row">
-                    <span className="project-no">No. {String(i + 1).padStart(2, "0")}</span>
-                    <StatusBadge status={p.status} />
-                  </div>
-                  <h3>{p.title}</h3>
-                  <p className="grant">Grant Received: {p.grant}</p>
-                  <span className="spacer" />
-                  {p.url && <div><ExtLink href={p.url} className="btn btn-outline btn-sm">Explore more ↗</ExtLink></div>}
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Video */}
+      {/* Projects: compact list, full cards live on the Projects page */}
       <section className="section band">
-        <div className="container video-wrap">
-          <div style={{ position: "relative" }}>
-            <Chapter n="Chapter 3" title={<>See digital storytelling <em>in action</em></>} />
-            <SpeechBubble className="d-bubble" />
-          </div>
-          <YouTube id={site.homeVideo} title={site.heading} />
-        </div>
-      </section>
-
-      {/* Outputs */}
-      <section className="section">
         <div className="container">
-          <Chapter
-            n="Chapter 4"
-            title={<>From the <em>lab</em></>}
-            aside={<Link href="/about#outputs" className="link-arrow">Lab-related Outputs →</Link>}
-          />
-          <div className="covers">
-            {outputs.map((o) => {
-              const inner = (
-                <>
-                  <div className="cover-img">{o.image && <img src={o.image} alt={o.title} />}</div>
-                  <span className="type">{o.type} · {o.year}</span>
-                  <h3>{o.title}</h3>
-                  <p className="cite">{o.authors} ({o.year})</p>
-                </>
-              );
-              return o.url ? (
-                <ExtLink key={o.title} href={o.url} className="cover-item">{inner}</ExtLink>
-              ) : (
-                <div key={o.title} className="cover-item">{inner}</div>
-              );
-            })}
+          <Chapter n="Chapter 3" title={<>Our <em>projects</em></>} />
+          <ol className="project-list">
+            {projects.map((p, i) => (
+              <li key={p.title}>
+                <span className="project-no">No. {String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <h3>{p.title}</h3>
+                  <span className="grant">{p.grant}</span>
+                </div>
+                <StatusBadge status={p.status} />
+              </li>
+            ))}
+          </ol>
+          <div style={{ marginTop: 32 }}>
+            <Link href="/projects" className="btn btn-primary">See all projects</Link>
           </div>
         </div>
       </section>
