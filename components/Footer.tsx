@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { nav, site } from "@/content/site";
+import { valueColor } from "@/components/ui";
 
 export default function Footer() {
   return (
@@ -8,7 +9,10 @@ export default function Footer() {
         <div className="footer-grid">
           <div>
             <h4>{site.name}</h4>
-            <p style={{ maxWidth: 400 }}>{site.department}</p>
+            <p style={{ maxWidth: 400, margin: 0 }}>{site.department}</p>
+            <div className="footer-values" aria-hidden="true">
+              {Object.values(valueColor).map((c) => <span key={c} style={{ background: c }} />)}
+            </div>
           </div>
           <div>
             <h4>Pages</h4>
@@ -21,12 +25,12 @@ export default function Footer() {
           <div>
             <h4>Contact</h4>
             <p style={{ marginBottom: 8 }}><a href={`mailto:${site.email}`}>{site.email}</a></p>
-            <p style={{ fontSize: "0.92rem" }}>{site.address.join(", ")}</p>
+            <p style={{ fontSize: ".92rem" }}>{site.address.join(", ")}</p>
           </div>
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} {site.name}</span>
-          <span>Draft v0.2</span>
+          <span>Draft v0.3</span>
         </div>
       </div>
     </footer>

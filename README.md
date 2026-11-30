@@ -1,4 +1,4 @@
-# DST in Language and Value Education: website (draft v0.2)
+# DST in Language and Value Education: website (draft v0.3)
 
 New website for the Digital Storytelling Lab, Department of English, CityU. It replaces the Wix site at digitalstorytellin4.wixsite.com/my-site-2.
 
