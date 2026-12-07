@@ -1,12 +1,12 @@
-// Lab Director and Lab Members, as listed on the current About us page.
+// Team Leader and Team Members, as listed on the current About us page.
 // photo: put the image in /public/team/ and write e.g. "/team/yu-baohua.jpg". Leave empty to show initials.
 
 export const director = {
   name: "Prof. YU Baohua",
-  role: "Lab Director",
+  role: "Team Leader",
   description: [
     "Prof. Yu works as an Associate Professor in the Department of English at City University of Hong Kong.",
-    "She is the leader of this digital storytelling (DST) lab and is responsible for several projects presented in this website.",
+    "She is the leader of this digital storytelling (DST) team and is responsible for several projects presented in this website.",
   ],
   profileUrl: "https://scholars.cityu.edu.hk/en/persons/baohuayu/",
   photo: "/team/yu-baohua.jpg",

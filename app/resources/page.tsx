@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Resources" };
 export default function Resources() {
   return (
     <>
-      <PageHeader doodle={<><BookStack style={{ width: 170 }} /><Star style={{ width: 30 }} color="var(--love)" /></>} label="Self-Learning Resources" title={<>Four stories, <em>four values</em></>} />
+      <PageHeader doodle={<><BookStack style={{ width: 170 }} /><Star style={{ width: 30 }} color="var(--love)" /></>} label="Self-Learning Resources" title={<>Exploring values <em>through stories</em></>} intro="Our research and teaching cover a broad range of values. These stories are a few examples, each built around one value, that learners can explore on their own." />
       <section className="section" style={{ paddingTop: 16 }}>
         <div className="container" style={{ display: "grid", gap: 28 }}>
           {resources.map((r) => {

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site } from "@/content/site";
 import { projects } from "@/content/projects";
 import { resources } from "@/content/resources";
+import { outputs, knowledgeTransfer } from "@/content/about";
 import { Chapter, ExtLink, Scribble, StatusBadge, valueColor } from "@/components/ui";
 import YouTube from "@/components/YouTube";
 import { BookStack, PaperPlane, SpeechBubble, Star } from "@/components/Doodles";
@@ -40,6 +41,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* At a glance: who we are, what we do, what we have achieved */}
+      <section className="section-sm glance-wrap">
+        <div className="container">
+          <div className="glance">
+            <div className="glance-text">
+              <span className="chapter-label">At a glance</span>
+              <dl>
+                <div><dt>Who we are</dt><dd>A research and teaching team in the Department of English at CityU, led by Prof. YU Baohua.</dd></div>
+                <div><dt>What we do</dt><dd>We use digital storytelling and new technologies to support language learning, values education and intercultural understanding.</dd></div>
+                <div><dt>What we have achieved</dt><dd>Funded projects with local schools, published research, and free story resources for teachers and learners.</dd></div>
+              </dl>
+            </div>
+            <ul className="stats">
+              <li><strong>{projects.length}</strong><span>funded projects</span></li>
+              <li><strong>{outputs.length}</strong><span>publications</span></li>
+              <li><strong>{knowledgeTransfer.length}</strong><span>media stories</span></li>
+              <li><strong>Top 2%</strong><span>scientists list, Stanford (Prof. Yu)</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* Video */}
       <section className="section band">
         <div className="container video-wrap">
@@ -56,8 +79,9 @@ export default function Home() {
         <div className="container">
           <Chapter
             n="Chapter 2"
-            title={<>Four values, <em>four stories</em></>}
-            aside={<Link href="/resources" className="link-arrow">All resources →</Link>}
+            title={<>Exploring values through <em>digital storytelling</em></>}
+            intro="Our research and teaching cover a broad range of values. The stories below are a few examples of how one story can open up a conversation about one value."
+            aside={<Link href="/resources" className="link-arrow">More resources →</Link>}
           />
           <div className="shelf">
             {resources.map((r) => (
@@ -91,6 +115,31 @@ export default function Home() {
           </ol>
           <div style={{ marginTop: 32 }}>
             <Link href="/projects" className="btn btn-primary">See all projects</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Where to start: paths for different visitors */}
+      <section className="section">
+        <div className="container">
+          <Chapter n="Where to start" title={<>Find what <em>you need</em></>} />
+          <div className="grid grid-4 audience">
+            <Link href="/resources" className="card fold"><div className="card-body">
+              <h3>Teachers</h3><p>Ready-made story resources and ideas for bringing digital storytelling into class.</p>
+              <span className="spacer" /><span className="link-arrow">Story resources →</span>
+            </div></Link>
+            <Link href="/resources" className="card fold"><div className="card-body">
+              <h3>Students</h3><p>Self-learning stories you can explore at your own pace.</p>
+              <span className="spacer" /><span className="link-arrow">Start learning →</span>
+            </div></Link>
+            <Link href="/about#outputs" className="card fold"><div className="card-body">
+              <h3>Researchers</h3><p>Our publications, research highlights and the projects behind them.</p>
+              <span className="spacer" /><span className="link-arrow">Read our work →</span>
+            </div></Link>
+            <Link href="/contact" className="card fold"><div className="card-body">
+              <h3>Collaborators</h3><p>Schools and partners interested in running a project with us.</p>
+              <span className="spacer" /><span className="link-arrow">Get in touch →</span>
+            </div></Link>
           </div>
         </div>
       </section>
