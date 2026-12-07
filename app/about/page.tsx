@@ -11,10 +11,10 @@ export const metadata: Metadata = { title: "About us" };
 
 const sections = [
   { id: "mission", label: "Our Mission" },
-  { id: "director", label: "Lab Director" },
-  { id: "members", label: "Lab Members" },
+  { id: "director", label: "Team Leader" },
+  { id: "members", label: "Team Members" },
   { id: "research", label: "Research" },
-  { id: "outputs", label: "Lab-related Outputs" },
+  { id: "outputs", label: "Team Outputs" },
   { id: "teaching", label: "Teaching" },
   { id: "knowledge-transfer", label: "Knowledge Transfer" },
 ];
@@ -61,7 +61,7 @@ export default function About() {
       {/* Director */}
       <section className="section" id="director">
         <div className="container">
-          <Chapter n="Lab Director" title={director.name} />
+          <Chapter n="Team Leader" title={director.name} />
           <div className="director">
             <figure className="polaroid" style={{ margin: 0 }}>
               {director.photo ? (
@@ -80,7 +80,7 @@ export default function About() {
           </div>
 
           <div id="members" style={{ marginTop: 88 }}>
-            <Chapter n="Lab Members" title={<>Our <em>team</em></>} />
+            <Chapter n="Team Members" title={<>Our <em>team</em></>} />
             <div className="grid grid-2">
               {members.map((m, i) => (
                 <div key={m.name} className="card fold">
@@ -119,7 +119,7 @@ export default function About() {
       {/* Outputs */}
       <section className="section" id="outputs">
         <div className="container">
-          <Chapter n="Lab-related Outputs" title={<>Publications</>} />
+          <Chapter n="Team Outputs" title={<>Publications</>} />
           <div className="covers">
             {outputs.map((o) => {
               const inner = (

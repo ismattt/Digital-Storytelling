@@ -1,4 +1,4 @@
-// General site details. All text here is taken from the lab's current website.
+// General site details. Most text here is taken from the team's current website.
 
 export const site = {
   name: "DST in Language and Value Education",
@@ -13,9 +13,9 @@ export const site = {
   ],
   contactIntro:
     "We welcome collaboration with schools interested in implementing our DST projects, and we also invite prospective students who would like to join our team to get in touch.",
-  // DRAFT mission statement written for this site. Please confirm the wording with Prof. Yu.
+  // Mission statement as revised by Dr. Wang (Dec 2026), with "lab" changed to "team" per Prof. Yu.
   mission:
-    "Led by Prof. YU Baohua in the Department of English at City University of Hong Kong, our lab studies how digital storytelling can support English language learning and value education. Through funded research projects with schools, student teachers and researchers, we design, trial and share story-based resources that help learners grow in language, digital skills and core values such as empathy, resilience, love and teamwork.",
+    "Led by Prof. YU Baohua in the Department of English at City University of Hong Kong, our team explores the potential of digital storytelling and innovative technologies to enhance language learning, values education, intercultural understanding and holistic learner development. Through funded research projects and collaborations with schools, teachers and researchers, we develop, evaluate and disseminate innovative pedagogical approaches and educational resources to support meaningful teaching and learning.",
   // YouTube video shown on the home page
   homeVideo: "W4dtFJeemGg",
 };

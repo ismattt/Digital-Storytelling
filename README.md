@@ -1,6 +1,6 @@
 # DST in Language and Value Education: website (draft v0.3)
 
-New website for the Digital Storytelling Lab, Department of English, CityU. It replaces the Wix site at digitalstorytellin4.wixsite.com/my-site-2.
+New website for the Digital Storytelling team, Department of English, CityU. It replaces the Wix site at digitalstorytellin4.wixsite.com/my-site-2.
 
 Built with Next.js and hosted on Vercel (free Hobby plan).
 
@@ -34,13 +34,13 @@ Then open http://localhost:3000.
 
 ## How to edit content
 
-All text lives in the `content/` folder, so most updates never touch page code. Everything there is taken from the lab's current website.
+All text lives in the `content/` folder, so most updates never touch page code. Everything there is taken from the team's current website.
 
 | What to change | File |
 | --- | --- |
 | Site name, heading, email, address, contact text, home video | `content/site.ts` |
-| Lab Director and Lab Members | `content/team.ts` |
-| Research, Lab-related Outputs, Teaching, Knowledge Transfer | `content/about.ts` |
+| Team Leader and Team Members | `content/team.ts` |
+| Research, Team Outputs, Teaching, Knowledge Transfer | `content/about.ts` |
 | Projects and their "Explore more" links | `content/projects.ts` |
 | Self-Learning Resources | `content/resources.ts` |
 
@@ -51,7 +51,7 @@ All text lives in the `content/` folder, so most updates never touch page code. 
 ## Pages
 
 - `/` Home
-- `/about` About us: Lab Director, Lab Members, Research, Lab-related Outputs, Teaching, Knowledge Transfer
+- `/about` About us: Team Leader, Team Members, Research, Team Outputs, Teaching, Knowledge Transfer
 - `/projects` Projects (Explore more links to the existing project pages for now)
 - `/resources` Self-Learning Resources
 - `/contact` Contact
